@@ -1,4 +1,5 @@
-~~```
+~~
+```
 {
     "entity": {
         "endTime": 177651,
@@ -18,4 +19,5 @@
     "action": "leave",
     "organization": "funny"
 }
-```~~  
+```  
+~~  
